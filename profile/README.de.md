@@ -5,21 +5,39 @@
 <table>
 <tr>
 <td width="76" valign="top"><img src="https://raw.githubusercontent.com/LunoX-OS/.github/main/profile/bilder/symbol-deck.webp" width="48" alt=""></td>
-<td><p><b>Lunox Deck</b><br>Die Kommandozentrale. Dein Tag, deine Projekte, deine Musik und alles, was dein PC gerade treibt.</p><a href="https://github.com/LunoX-OS/deck/releases/latest/download/Lunox-Deck-Setup.exe"><img src="https://raw.githubusercontent.com/LunoX-OS/.github/main/profile/bilder/laden-de.webp" height="44" alt="Lunox Deck laden"></a></td>
+<td><p><b>Lunox Deck</b><br>Die Kommandozentrale. Dein Tag, deine Projekte, deine Musik und alles, was dein PC gerade treibt.</p></td>
 </tr>
 <tr>
 <td width="76" valign="top"><img src="https://raw.githubusercontent.com/LunoX-OS/.github/main/profile/bilder/symbol-files.webp" width="48" alt=""></td>
-<td><p><b>Lunox Files</b><br>Dateien finden, während du tippst, und sehen, was deinen Speicher frisst.</p><a href="https://github.com/LunoX-OS/files/releases/latest/download/Lunox-Files-Setup.exe"><img src="https://raw.githubusercontent.com/LunoX-OS/.github/main/profile/bilder/laden-de.webp" height="44" alt="Lunox Files laden"></a></td>
+<td><p><b>Lunox Files</b><br>Dateien finden, während du tippst, und sehen, was deinen Speicher frisst.</p></td>
 </tr>
 <tr>
 <td width="76" valign="top"><img src="https://raw.githubusercontent.com/LunoX-OS/.github/main/profile/bilder/symbol-capture.webp" width="48" alt=""></td>
-<td><p><b>Lunox Capture</b><br>Clips, Aufnahmen und Screenshots. Auch von dem, was gerade eben passiert ist.</p><a href="https://github.com/LunoX-OS/capture/releases/latest/download/Lunox-Capture-Setup.exe"><img src="https://raw.githubusercontent.com/LunoX-OS/.github/main/profile/bilder/laden-de.webp" height="44" alt="Lunox Capture laden"></a></td>
+<td><p><b>Lunox Capture</b><br>Clips, Aufnahmen und Screenshots. Auch von dem, was gerade eben passiert ist.</p></td>
 </tr>
 </table>
+
+<p align="center"><a href="https://github.com/LunoX-OS/.github/releases/latest/download/Lunox-Setup.exe"><img src="https://raw.githubusercontent.com/LunoX-OS/.github/main/profile/bilder/laden-de.webp" height="64" alt="Lunox herunterladen"></a></p>
+
+<p align="center"><b>Ein Download für alle drei.</b> Das Setup fragt dich, welche Programme du haben willst.</p>
 
 **Verfügbar für Windows 11 mit 64 Bit (Intel oder AMD)** (Windows 10 ist nicht getestet). Jedes Programm läuft für sich allein, nimm nur, was du magst. Beim ersten Start warnt Windows, [hier steht, warum](#windows-wird-warnen).
 
 **Ausprobiert? [Sag mir, wie du es findest](#sag-mir-wie-du-es-findest).**
+
+## So kommst du an Lunox
+
+Du musst nichts programmieren, kein Konto anlegen und keinen Server haben. Ein PC mit Windows 11 reicht.
+
+1. **Herunterladen:** Klick auf [Lunox herunterladen](https://github.com/LunoX-OS/.github/releases/latest/download/Lunox-Setup.exe). Hält dein Browser die Datei zurück, [steht hier, warum und was du tust](#windows-wird-warnen).
+2. **Öffnen:** Starte `Lunox-Setup.exe` in deinem Download-Ordner mit einem Doppelklick.
+3. **Warnung lesen:** Windows zeigt wahrscheinlich ein blaues Fenster, weil Lunox neu ist. Weiter geht es dort über **Weitere Informationen** und dann **Trotzdem ausführen**. Willst du vorher sicher sein, dass du die echte Datei hast, [prüf sie so](#windows-wird-warnen).
+4. **Auswählen:** Kreuz an, was du haben willst. Weißt du es noch nicht, fang mit Lunox Deck an. Die anderen holst du später mit demselben Setup nach.
+5. **Loslegen:** Nach dem Installieren öffnet sich dein Programm. Deck führt dich beim ersten Mal durch die ersten Schritte. Später findest du jedes Programm im Startmenü, such dort nach „Lunox“.
+
+<p align="center"><img src="https://raw.githubusercontent.com/LunoX-OS/.github/main/profile/bilder/setup-de.webp" width="560" alt="Die Auswahl im Setup: Lunox Deck ist angekreuzt, Lunox Files und Lunox Capture kannst du dazunehmen."></p>
+
+Gefällt es dir nicht? In den Windows-Einstellungen unter „Installierte Apps“ wirst du jedes Programm einzeln wieder los.
 
 <br>
 
@@ -31,7 +49,7 @@ Ein Fenster für deinen ganzen Tag. Die Kacheln liegen, wo du sie haben willst, 
 
 <img src="https://raw.githubusercontent.com/LunoX-OS/.github/main/profile/bilder/notch.webp" width="100%" alt="Bewegtes Bild: Eine kleine Leiste oben am Bildschirm klappt auf und zeigt Musik, den Tag, Regler, Aufgaben, Clips und die Auslastung.">
 
-Sie hängt oben am Bildschirmrand und klappt auf, wenn du sie brauchst. Musik, Termine, Helligkeit, Lautstärke, Fokus-Timer, Aufgaben, deine letzten Clips. Elf Seiten, jede nur einen Klick entfernt. Sie bleibt aus, bis du sie einschaltest.
+Notch heißt die schwarze Aussparung oben im Bildschirm, die man von iPhone und MacBook kennt. Hier ist sie eine kleine Leiste im Bild: Sie hängt oben am Bildschirmrand und klappt auf, wenn du sie brauchst. Musik, Termine, Helligkeit, Lautstärke, Fokus-Timer, Aufgaben, deine letzten Clips. Elf Seiten, jede nur einen Klick entfernt. Sie bleibt aus, bis du sie einschaltest.
 
 ### Regnet es gleich?
 
@@ -84,10 +102,10 @@ Im Winter liegt Schnee auf den Kacheln, im Herbst fallen Blätter. Behalte deine
 - **Einrichtung mitnehmen:** deine Einstellungen aus Deck, Files und Capture in einer Datei für den nächsten PC. Zugänge bleiben draußen, den Tresor nimmst du nur auf Wunsch mit, und er bleibt verschlüsselt.
 - **Projekte:** jedes Vorhaben mit Stand, nächster Aufgabe und Fortschritt am Schieberegler.
 - **Notizen und Wissensnetz:** sieh, wie deine Notizen zusammenhängen.
-- **Passwörter und 2FA-Codes:** in einem Tresor mit AES-256. Das Masterpasswort kennst nur du, und niemand kann es zurücksetzen.
+- **Passwörter und Anmelde-Codes:** in einem stark verschlüsselten Tresor (AES-256). Er zeigt dir auch die sechsstelligen 2FA-Codes, nach denen viele Seiten beim Anmelden fragen. Das Masterpasswort kennst nur du, und niemand kann es zurücksetzen.
 - **Spotify:** Playlists und Wiedergabe direkt in Deck. Du brauchst Premium und eine eigene kostenlose Spotify-App, Deck führt dich hindurch.
 - **Claude und Codex:** sieh dein Limit und finde alte Unterhaltungen wieder. Deck liest sie erst, wenn du zustimmst.
-- **Dein eigener Server:** Hast du einen Linux-Rechner, nimmst du ihn über SSH dazu. Nötig ist keiner.
+- **Dein eigener Server:** Hast du einen Linux-Rechner, zeigt dir Deck, wie es ihm geht. Auf ihm musst du nichts installieren, Deck liest nur mit. Du brauchst dafür eine Anmeldung per SSH-Schlüssel, ein Passwort allein reicht nicht. Die Liste der Programme füllt sich nur mit Docker. Wenn dir das nichts sagt, überspring es einfach, nötig ist kein Server.
 
 **In Erprobung** sind fünf Funktionen, die noch nicht überall getestet sind. In Deck tragen sie dieses Schild: FPS in der Notch, Modi, Arbeitsplätze mit mehreren Bildschirmen, „Schneller“ und Stream Deck. [Was sie können und was nicht](https://github.com/LunoX-OS/deck/blob/main/README.de.md#in-erprobung).
 
@@ -153,13 +171,15 @@ Alle Bilder auf dieser Seite zeigen erfundene Daten.
 
 ## Windows wird warnen
 
-Die Programme sind neu und nicht signiert, denn ein Zertifikat kostet jedes Jahr Geld. Windows kennt sie deshalb nicht und sagt wahrscheinlich „Unbekannter Herausgeber“ oder „Der Computer wurde durch Windows geschützt“. Bevor du auf **Weitere Informationen** und **Trotzdem ausführen** klickst, prüf, ob du die richtige Datei hast. Öffne PowerShell im Download-Ordner:
+Edge hält den Download vielleicht erst einmal zurück und sagt, die Datei werde „häufig nicht heruntergeladen“. So geht es jeder neuen Datei, die noch kaum jemand geladen hat. Über die drei Punkte neben dem Eintrag in der Download-Liste kannst du sie behalten.
+
+Die Programme sind neu und nicht signiert, denn ein Zertifikat kostet jedes Jahr Geld. Windows kennt sie deshalb nicht und sagt wahrscheinlich „Unbekannter Herausgeber“ oder „Der Computer wurde durch Windows geschützt“. Bevor du auf **Weitere Informationen** und **Trotzdem ausführen** klickst, prüf, ob du die richtige Datei hast. So geht das: Öffne deinen Download-Ordner, klick mit der rechten Maustaste auf eine freie Stelle und wähle den Eintrag mit „Terminal“. In das Fenster, das aufgeht, kopierst du diese Zeile und drückst Enter. Sie ändert nichts, sie rechnet nur eine Prüfzahl aus, die praktisch nur diese eine Datei hat:
 
 ```powershell
-Get-FileHash Lunox-Deck-Setup.exe
+Get-FileHash Lunox-Setup.exe
 ```
 
-Das Ergebnis muss mit der Zahl in `SHA256SUMS.txt` übereinstimmen, die liegt neben jedem Download. Die Setups baue ich auf meinem eigenen PC. Willst du dich darauf nicht verlassen, kannst du sie aus dem öffentlichen Quelltext [selbst bauen](https://github.com/LunoX-OS/deck/blob/main/README.de.md#selbst-bauen).
+Das Ergebnis muss mit der Zahl in `SHA256SUMS.txt` übereinstimmen, die liegt auf der [Release-Seite](https://github.com/LunoX-OS/.github/releases/latest). Das Setup baue ich auf meinem eigenen PC. Willst du dich darauf nicht verlassen, kannst du alles aus dem öffentlichen Quelltext [selbst bauen](https://github.com/LunoX-OS/deck/blob/main/README.de.md#selbst-bauen).
 
 Nach einem Update kann auch deine Firewall noch einmal nachfragen und das Programm so lange blockieren, weil sich die Datei geändert hat. Prüf dann genauso die Zahl, bevor du es erlaubst.
 

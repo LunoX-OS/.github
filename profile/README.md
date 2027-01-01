@@ -5,21 +5,39 @@
 <table>
 <tr>
 <td width="76" valign="top"><img src="https://raw.githubusercontent.com/LunoX-OS/.github/main/profile/bilder/symbol-deck.webp" width="48" alt=""></td>
-<td><p><b>Lunox Deck</b><br>The command center. Your day, your projects, your music and everything your PC is up to.</p><a href="https://github.com/LunoX-OS/deck/releases/latest/download/Lunox-Deck-Setup.exe"><img src="https://raw.githubusercontent.com/LunoX-OS/.github/main/profile/bilder/laden-en.webp" height="44" alt="Download Lunox Deck"></a></td>
+<td><p><b>Lunox Deck</b><br>The command center. Your day, your projects, your music and everything your PC is up to.</p></td>
 </tr>
 <tr>
 <td width="76" valign="top"><img src="https://raw.githubusercontent.com/LunoX-OS/.github/main/profile/bilder/symbol-files.webp" width="48" alt=""></td>
-<td><p><b>Lunox Files</b><br>A file manager that finds things while you type and shows what eats your disk.</p><a href="https://github.com/LunoX-OS/files/releases/latest/download/Lunox-Files-Setup.exe"><img src="https://raw.githubusercontent.com/LunoX-OS/.github/main/profile/bilder/laden-en.webp" height="44" alt="Download Lunox Files"></a></td>
+<td><p><b>Lunox Files</b><br>A file manager that finds things while you type and shows what eats your disk.</p></td>
 </tr>
 <tr>
 <td width="76" valign="top"><img src="https://raw.githubusercontent.com/LunoX-OS/.github/main/profile/bilder/symbol-capture.webp" width="48" alt=""></td>
-<td><p><b>Lunox Capture</b><br>Clips, recordings and screenshots. Even of the thing that just happened.</p><a href="https://github.com/LunoX-OS/capture/releases/latest/download/Lunox-Capture-Setup.exe"><img src="https://raw.githubusercontent.com/LunoX-OS/.github/main/profile/bilder/laden-en.webp" height="44" alt="Download Lunox Capture"></a></td>
+<td><p><b>Lunox Capture</b><br>Clips, recordings and screenshots. Even of the thing that just happened.</p></td>
 </tr>
 </table>
+
+<p align="center"><a href="https://github.com/LunoX-OS/.github/releases/latest/download/Lunox-Setup.exe"><img src="https://raw.githubusercontent.com/LunoX-OS/.github/main/profile/bilder/laden-en.webp" height="64" alt="Download Lunox"></a></p>
+
+<p align="center"><b>One download for all three.</b> The setup asks which apps you want.</p>
 
 **Available for Windows 11, 64-bit (Intel or AMD)** (Windows 10 is not tested). Each app works on its own, so take only what you like. The apps speak German only for now. Windows will show a warning on first start, [here is why](#windows-will-warn-you).
 
 **Tried it? [Tell me what you think](#tell-me-what-you-think).**
+
+## How to get Lunox
+
+You don't have to write code, create an account or own a server. A PC with Windows 11 is enough.
+
+1. **Download:** click [Download Lunox](https://github.com/LunoX-OS/.github/releases/latest/download/Lunox-Setup.exe). If your browser holds the file back, [here is why and what to do](#windows-will-warn-you).
+2. **Open:** double-click `Lunox-Setup.exe` in your Downloads folder.
+3. **Read the warning:** Windows will probably show a blue window because Lunox is new. To go on, click **More info** and then **Run anyway**. If you want to be sure first that you have the real file, [check it like this](#windows-will-warn-you).
+4. **Choose:** tick the apps you want. Not sure yet? Start with Lunox Deck. You can add the others later with the same setup.
+5. **Start:** after installing, your app opens. Deck walks you through the first steps the first time. Later you find every app in the Start menu, search for “Lunox” there.
+
+<p align="center"><img src="https://raw.githubusercontent.com/LunoX-OS/.github/main/profile/bilder/setup-en.webp" width="560" alt="The choice in the setup: Lunox Deck is ticked, you can add Lunox Files and Lunox Capture."></p>
+
+Don't like it? You can remove each app on its own in the Windows settings under “Installed apps”.
 
 <br>
 
@@ -31,7 +49,7 @@ One window for your whole day. Tiles go where you want them, as big as you want 
 
 <img src="https://raw.githubusercontent.com/LunoX-OS/.github/main/profile/bilder/notch.webp" width="100%" alt="Moving picture: a small bar at the top of the screen opens and shows music, today, controls, tasks, clips and performance.">
 
-It hangs from the top edge of your screen and opens when you need it. Music, appointments, brightness, volume, focus timer, tasks, your latest clips. Eleven pages, all one click away. It stays off until you turn it on.
+A notch is the black cutout at the top of the screen that you know from iPhones and MacBooks. Here it is a small bar on the screen: it hangs from the top edge and opens when you need it. Music, appointments, brightness, volume, focus timer, tasks, your latest clips. Eleven pages, all one click away. It stays off until you turn it on.
 
 ### Rain in ten minutes?
 
@@ -84,10 +102,10 @@ Snow settles on the tiles in winter, leaves fall in autumn. Keep your favorite s
 - **Take your setup with you:** your settings from Deck, Files and Capture in one file for the next PC. Sign-ins stay out. The vault comes along only if you want, and it stays encrypted.
 - **Projects:** every plan with its status, next task and progress on a fader.
 - **Notes and knowledge map:** see how your notes hang together.
-- **Passwords and 2FA codes:** in a vault encrypted with AES-256. Only you know the master password, and nobody can reset it.
+- **Passwords and sign-in codes:** in a strongly encrypted vault (AES-256). It also shows the six-digit 2FA codes many sites ask for when you sign in. Only you know the master password, and nobody can reset it.
 - **Spotify:** playlists and playback right in Deck. Needs Premium and your own free Spotify app, Deck walks you through it.
 - **Claude and Codex:** see your limit and find old chats again. Deck reads them only after you say yes.
-- **Your own server:** add a Linux machine over SSH if you have one. You don't need one.
+- **Your own server:** if you have a Linux machine, Deck shows you how it is doing. You don't install anything on it, Deck only reads. You need to sign in with an SSH key, a password alone won't do. The list of programs only fills up with Docker. If this means nothing to you, just skip it, you don't need a server.
 
 Five features are marked **In Erprobung** (being tested) in Deck, because they have not been tried everywhere yet: FPS in the notch, modes, workspaces with several screens, "Schneller" (speed up Windows) and Stream Deck. [What they can and cannot do](https://github.com/LunoX-OS/deck#being-tested).
 
@@ -153,13 +171,15 @@ All pictures on this page show made up data.
 
 ## Windows will warn you
 
-The apps are new and not signed, because a certificate costs money every year. So Windows doesn't know them and will probably say “Unknown publisher” or “Windows protected your PC”. Before you click on **More info** and **Run anyway**, check that you got the right file. Open PowerShell in your download folder:
+Edge may hold the download back at first and say the file “isn't commonly downloaded”. That happens to every new file that few people have downloaded yet. You can keep it with the three dots next to the entry in the download list.
+
+The apps are new and not signed, because a certificate costs money every year. So Windows doesn't know them and will probably say “Unknown publisher” or “Windows protected your PC”. Before you click on **More info** and **Run anyway**, check that you got the right file. Here is how: open your Downloads folder, right-click an empty spot and choose the entry with “Terminal”. Copy this line into the window that opens and press Enter. It changes nothing, it only works out a check number that practically only this one file has:
 
 ```powershell
-Get-FileHash Lunox-Deck-Setup.exe
+Get-FileHash Lunox-Setup.exe
 ```
 
-The result has to match the number in `SHA256SUMS.txt`, which sits next to every download. I build the setups on my own PC. If you would rather not rely on that, you can [build them yourself](https://github.com/LunoX-OS/deck#build-it-yourself) from the public source code.
+The result has to match the number in `SHA256SUMS.txt`, on the [release page](https://github.com/LunoX-OS/.github/releases/latest). I build the setup on my own PC. If you would rather not rely on that, you can [build everything yourself](https://github.com/LunoX-OS/deck#build-it-yourself) from the public source code.
 
 After an update, your firewall may also ask again and block the app until you answer, because the file has changed. Check the number the same way before you allow it.
 
